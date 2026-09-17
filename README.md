@@ -507,9 +507,9 @@ XIO_DUMP0001...
 
 ### Maximum Configurations
 
-Given XDR ceiling of 3.4 GHz and 800 MHz rule:
-- **Theoretical CELL max**: 3.4 + 0.8 = 4.2 GHz
-- **Practical CELL max**: 4.0-4.1 GHz (silicon/voltage limited)
+XDR ceiling can range, Samsung on average is 3.8GHz and Elpida is 4.6GHz but we are hit with a 800 MHz rule where cell cannot go 800mhz above XDR, this gap decreases the higher you go:
+- **Theoretical CELL max**: It is theoretically possible that the cell can hit the maximum of 5.3GHz with great silicon lottery, but in some cases it can be possible to hit 4.8GHz on 65/45nm cell and as high as 4.2GHz on 90nm Cell.
+- **Practical CELL max**: For 90nm Cell the average is 3.8GHz, for 65nm and 45nm the average is around 4.4-4.6GHz but silicon lottery plays a big role here
 
 ---
 
